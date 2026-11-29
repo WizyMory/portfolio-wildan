@@ -1,0 +1,25 @@
+{
+  "title": "Autonomous Mobile Forklift",
+  "category": "Robotika",
+  "summary": "Robot forklift bergerak dengan mekanisme pengangkat di bagian depan dan belakang.",
+  "description": "Robot dirancang untuk memindahkan objek. Lokalisasi dan navigasinya menggunakan MPU6050 untuk data rotasi dan encoder magnetik untuk translasi. Mekanisme forklift di kedua sisi mendukung strategi pemindahan objek.",
+  "contributions": [
+    "Mendesain basis robot dan manipulator forklift di Autodesk Fusion.",
+    "Menentukan strategi penyelesaian misi pemindahan objek."
+  ],
+  "technologies": [
+    "Autodesk Fusion",
+    "MPU6050",
+    "Encoder magnetik"
+  ],
+  "cover": "/media/forklift-robot.webp",
+  "cover_alt": "Prototipe forklift dengan rangka, roda, dan rangkaian elektronik.",
+  "featured": false,
+  "gallery": [
+    {
+      "image": "/media/forklift-cad.webp",
+      "caption": "Model CAD basis robot dan mekanisme forklift."
+    }
+  ],
+  "demo_url": "https://youtube.com/shorts/vGyXMzNPQNY"
+}

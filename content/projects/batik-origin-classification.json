@@ -1,0 +1,32 @@
+{
+  "title": "Batik Origin Classification",
+  "category": "AI",
+  "summary": "Klasifikasi daerah asal batik berdasarkan tekstur dan motif kain.",
+  "description": "Local Binary Pattern (LBP) merangkum pola intensitas lokal menjadi histogram fitur. Support Vector Machine (SVM) memakai fitur tersebut untuk mengklasifikasikan daerah asal batik. Galeri memuat contoh prediksi dari portofolio.",
+  "contributions": [
+    "Membersihkan dan menyiapkan dataset gambar batik.",
+    "Mengekstrak fitur LBP dan melatih model klasifikasi SVM."
+  ],
+  "technologies": [
+    "Local Binary Pattern",
+    "Support Vector Machine",
+    "Computer vision"
+  ],
+  "cover": "/media/batik-confusion-matrix.webp",
+  "cover_alt": "Confusion matrix klasifikasi daerah asal batik.",
+  "featured": false,
+  "gallery": [
+    {
+      "image": "/media/batik-prediction-1.webp",
+      "caption": "Contoh prediksi pada satu gambar motif batik."
+    },
+    {
+      "image": "/media/batik-prediction-2.webp",
+      "caption": "Contoh prediksi pada gambar motif batik yang berbeda."
+    },
+    {
+      "image": "/media/batik-prediction-3.webp",
+      "caption": "Daftar kelas dan skor prediksi untuk satu gambar."
+    }
+  ]
+}

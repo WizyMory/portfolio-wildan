@@ -1,0 +1,25 @@
+{
+  "title": "Line Follower Food Delivery Robot",
+  "category": "Robotika",
+  "summary": "Prototipe robot pengantar makanan yang memilih meja dari warna yang dibaca sensor.",
+  "description": "Prototipe AGV mengikuti jalur di lantai. Sensor warna TCS3200 membaca warna saat mengambil muatan uji berupa bola pingpong. Hasil pembacaan dipetakan ke meja tujuan.",
+  "contributions": [
+    "Memprogram perilaku robot dari pengambilan muatan hingga pengantaran.",
+    "Menyusun strategi pengantaran dan melakukan tuning PID untuk line following."
+  ],
+  "technologies": [
+    "PID",
+    "TCS3200",
+    "AGV"
+  ],
+  "cover": "/media/line-follower-robot.webp",
+  "cover_alt": "Robot pengantar makanan sedang berada di atas lintasan bergaris.",
+  "featured": false,
+  "gallery": [
+    {
+      "image": "/media/line-follower-track.webp",
+      "caption": "Robot dengan muatan uji pada lintasan pengantaran."
+    }
+  ],
+  "demo_url": "https://youtube.com/shorts/yTArxCDJS4g"
+}

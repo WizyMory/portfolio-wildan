@@ -1,0 +1,25 @@
+{
+  "title": "Sound-Based Plant Pest Repeller",
+  "category": "Embedded & IoT",
+  "summary": "Perangkat prototipe berbasis ESP32 dengan keluaran suara frekuensi tinggi dan panel surya.",
+  "description": "Prototipe ini dirancang untuk membantu menghalau hama tanaman. ESP32 memungkinkan pengendalian jarak jauh, sedangkan panel surya dan baterai menyediakan daya untuk perangkat. Rangkaian timer 555 digunakan untuk mengatur keluaran suara.",
+  "contributions": [
+    "Merancang dan merakit sistem kelistrikan perangkat.",
+    "Mengatur keluaran suara menggunakan timer 555."
+  ],
+  "technologies": [
+    "ESP32",
+    "Timer 555",
+    "IoT",
+    "Panel surya"
+  ],
+  "cover": "/media/pest-repeller.webp",
+  "cover_alt": "Unit pengusir hama dengan panel dan kotak elektronik di lokasi pemasangan.",
+  "featured": false,
+  "gallery": [
+    {
+      "image": "/media/pest-repeller-team.webp",
+      "caption": "Tim proyek di lokasi pemasangan perangkat."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Smart Parking System",
+  "category": "Embedded & IoT",
+  "summary": "Peta parkir web yang diperbarui saat sensor mendeteksi perubahan di tiap petak.",
+  "description": "Satu sensor inframerah digunakan untuk setiap petak parkir. ESP32 dan Python memakai MQTT dengan pola publish–subscribe agar status ketersediaan petak bisa ditampilkan pada dasbor web.",
+  "contributions": [
+    "Menyiapkan komunikasi MQTT untuk menerima data dari ESP32.",
+    "Membuat antarmuka yang menampilkan status petak parkir."
+  ],
+  "technologies": [
+    "ESP32",
+    "MQTT",
+    "Python",
+    "Sensor inframerah"
+  ],
+  "cover": "/media/parking-dashboard.webp",
+  "cover_alt": "Tangkapan layar dasbor peta parkir dengan status petak berwarna.",
+  "featured": false,
+  "gallery": [
+    {
+      "image": "/media/parking-prototype.webp",
+      "caption": "Maket fisik sistem parkir."
+    }
+  ],
+  "demo_url": "https://youtube.com/shorts/iWyd_wy3_wU"
+}

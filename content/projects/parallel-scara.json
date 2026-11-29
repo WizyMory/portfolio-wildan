@@ -1,0 +1,28 @@
+{
+  "title": "Parallel SCARA",
+  "category": "Robotika",
+  "summary": "Manipulator paralel yang mengubah pembacaan visi komputer menjadi gerakan untuk menyortir objek.",
+  "description": "Proyek ini menggabungkan manipulator SCARA paralel dan model visi komputer untuk tugas penyortiran sampah. Desain paralel digunakan untuk mempelajari kekakuan dan presisi dibandingkan dengan konfigurasi SCARA biasa.",
+  "contributions": [
+    "Mengintegrasikan persamaan kinematika invers pada manipulator.",
+    "Menghubungkan keluaran visi komputer dengan gerakan manipulator."
+  ],
+  "technologies": [
+    "SCARA",
+    "Kinematika invers",
+    "Computer vision"
+  ],
+  "cover": "/media/parallel-scara-prototype.webp",
+  "cover_alt": "Prototipe manipulator paralel dengan dua lengan yang tersambung.",
+  "featured": true,
+  "gallery": [
+    {
+      "image": "/media/parallel-scara-workbench.webp",
+      "caption": "Manipulator paralel di meja kerja."
+    },
+    {
+      "image": "/media/parallel-scara-kinematics.webp",
+      "caption": "Diagram geometri mekanisme SCARA paralel."
+    }
+  ]
+}

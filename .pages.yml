@@ -1,0 +1,93 @@
+media:
+  input: assets/media
+  output: /media
+  rename: safe
+  extensions: [jpg, jpeg, png, webp, avif, gif]
+
+content:
+  - name: profile
+    label: Profil & Kontak
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - { name: name, label: Nama, type: string, required: true }
+      - { name: headline, label: Bidang, type: string, required: true }
+      - { name: intro, label: Perkenalan singkat, type: text, required: true }
+      - { name: bio, label: Tentang saya, type: text, required: true }
+      - { name: photo, label: Foto profil, type: image }
+      - { name: photo_alt, label: Deskripsi foto, type: string }
+      - { name: email, label: Email publik, type: string, required: true }
+      - { name: github, label: URL GitHub, type: string }
+      - { name: linkedin, label: URL LinkedIn, type: string }
+      - { name: instagram, label: URL Instagram, type: string }
+      - name: skills
+        label: Kelompok keahlian
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Nama kelompok, type: string, required: true }
+          - { name: items, label: Keahlian, type: string, list: true, required: true }
+
+  - name: projects
+    label: Proyek
+    type: collection
+    path: content/projects
+    format: json
+    filename:
+      template: "{primary}.json"
+      field: create
+    view:
+      primary: title
+      fields: [title, category, year]
+    fields:
+      - { name: title, label: Judul, type: string, required: true }
+      - { name: category, label: Bidang proyek, type: string, required: true }
+      - { name: year, label: Tahun, type: number }
+      - { name: featured, label: Proyek unggulan, type: boolean }
+      - { name: summary, label: Ringkasan kartu, type: text, required: true }
+      - { name: description, label: Tentang proyek, type: text, required: true }
+      - { name: contributions, label: Kontribusi saya, type: string, list: true }
+      - { name: technologies, label: Teknologi, type: string, list: true }
+      - { name: cover, label: Gambar utama, type: image }
+      - { name: cover_alt, label: Deskripsi gambar utama, type: string }
+      - { name: demo_url, label: URL demo, type: string }
+      - { name: repo_url, label: URL kode sumber, type: string }
+      - name: gallery
+        label: Galeri
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Gambar, type: image, required: true }
+          - { name: caption, label: Keterangan gambar, type: string, required: true }
+
+  - name: certificates
+    label: Prestasi & Sertifikasi
+    type: collection
+    path: content/certificates
+    format: json
+    filename:
+      template: "{primary}.json"
+      field: create
+    view:
+      primary: title
+      fields: [title, kind, issuer, year]
+    fields:
+      - { name: title, label: Nama prestasi atau sertifikasi, type: string, required: true }
+      - name: kind
+        label: Jenis
+        type: select
+        required: true
+        options:
+          values: [Sertifikasi, Prestasi]
+      - { name: issuer, label: Penerbit atau nama acara, type: string, required: true }
+      - { name: year, label: Tahun, type: number, required: true }
+      - name: issued_on
+        label: Tanggal terbit
+        type: date
+        default: ""
+        options:
+          format: yyyy-MM-dd
+      - { name: description, label: Keterangan, type: text }
+      - { name: image, label: Foto dokumen, type: image }
+      - { name: credential_url, label: URL verifikasi atau bukti, type: string }

@@ -1,0 +1,28 @@
+{
+  "title": "Waste Sorting Robot",
+  "category": "Robotika",
+  "summary": "Robot AGV yang mengenali dan menyortir sembilan jenis sampah untuk KRTMI 2024.",
+  "description": "Robot menggunakan visi komputer untuk mengenali sembilan jenis sampah. Lengan SCARA dengan pengisap mengambil objek, sementara empat roda mecanum membantu robot bergerak di arena. Tim Universitas Airlangga menjuarai KRTMI 2024.",
+  "contributions": [
+    "Membuat dataset visi komputer untuk jenis sampah yang digunakan di arena.",
+    "Melatih model deteksi objek dengan YOLOv8.",
+    "Memprogram logika robot dan menyusun strategi penyortiran bersama tim."
+  ],
+  "technologies": [
+    "YOLOv8",
+    "Computer vision",
+    "SCARA",
+    "Mecanum"
+  ],
+  "cover": "/media/waste-sorting-robot.webp",
+  "cover_alt": "Robot penyortir sampah dengan lengan SCARA di area uji.",
+  "featured": true,
+  "gallery": [
+    {
+      "image": "/media/krtmi-team.webp",
+      "caption": "Tim KRTMI Universitas Airlangga bersama robot penyortir sampah."
+    }
+  ],
+  "demo_url": "https://youtu.be/lYRIA7keZj0",
+  "year": 2024
+}

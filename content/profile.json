@@ -1,0 +1,38 @@
+{
+  "name": "Wildan Fauzi",
+  "headline": "Robotika & Kecerdasan Buatan",
+  "intro": "Saya mahasiswa Teknik Robotika dan Kecerdasan Buatan di Universitas Airlangga. Saya mengembangkan proyek navigasi robot, visi komputer, dan sistem tertanam.",
+  "bio": "Saya tertarik pada cara robot membaca lingkungan dan menerjemahkan hasilnya menjadi gerakan. Sebagai anggota divisi pemrograman tim Universitas Airlangga, saya turut membantu tim menjuarai Kontes Robot Tematik Indonesia (KRTMI) 2024.",
+  "photo": "/media/wildan-fauzi.webp",
+  "photo_alt": "Wildan Fauzi mengenakan jaket hijau",
+  "email": "wildan.fauzi-2023@ftmm.unair.ac.id",
+  "instagram": "https://www.instagram.com/willll_fz/",
+  "skills": [
+    {
+      "title": "Robotika & Desain",
+      "items": [
+        "ROS 2",
+        "Desain mekanik",
+        "CAD",
+        "Kinematika"
+      ]
+    },
+    {
+      "title": "Pemrograman & AI",
+      "items": [
+        "Python",
+        "Computer vision",
+        "Machine learning"
+      ]
+    },
+    {
+      "title": "Embedded & Komunikasi",
+      "items": [
+        "Arduino IDE",
+        "Elektronika",
+        "MQTT",
+        "Modbus"
+      ]
+    }
+  ]
+}

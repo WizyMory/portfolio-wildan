@@ -1,0 +1,18 @@
+{
+  "title": "Autonomous Navigation with Q-Learning",
+  "category": "Robotika",
+  "summary": "Pelatihan agen navigasi TurtleBot3 untuk menghindari rintangan di simulasi.",
+  "description": "Proyek ini mengeksplorasi penggunaan Q-learning untuk navigasi robot berpenggerak diferensial. Agen belajar melalui percobaan dan menggunakan reward untuk memperbarui Q-value saat memilih tindakan di lingkungan simulasi.",
+  "contributions": [
+    "Melatih agen Q-learning untuk TurtleBot3 Burger di lingkungan Robot Operating System."
+  ],
+  "technologies": [
+    "Q-learning",
+    "TurtleBot3 Burger",
+    "Robot Operating System"
+  ],
+  "cover": "/media/q-learning-navigation.webp",
+  "cover_alt": "Simulasi TurtleBot3 di arena berwarna biru dengan beberapa rintangan.",
+  "featured": true,
+  "demo_url": "https://youtu.be/IYqdQNAmiIU"
+}
