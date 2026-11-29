@@ -2,6 +2,10 @@
 
 Situs portofolio robotika dan kecerdasan buatan. Beranda, detail proyek, dan galeri awal menggunakan isi serta gambar dari `Portofolio.pdf`. Situs dibangun dengan Python 3 tanpa paket tambahan, dipublikasikan lewat GitHub Pages, dan bisa diperbarui lewat formulir Pages CMS.
 
+[Repo portofolio](https://github.com/WizyMory/portfolio-wildan) · [Alamat situs GitHub Pages](https://wizymory.github.io/portfolio-wildan/) · [Buka Pages CMS](https://app.pagescms.org/)
+
+Untuk pembaruan rutin setelah CMS terhubung, mulai dari [cara menambah atau mengedit konten](#4-tambahkan-atau-edit-konten).
+
 ## 1. Buka situs di komputer
 
 Dari terminal Linux, jalankan perintah berikut dari folder proyek.
@@ -16,7 +20,9 @@ Buka [http://127.0.0.1:8000](http://127.0.0.1:8000) di browser. Tekan Ctrl+C unt
 
 ## 2. Publikasikan ke GitHub Pages
 
-1. Buat [repo GitHub baru](https://github.com/new), misalnya `portfolio`, dengan visibilitas **Public** jika memakai GitHub Free. Buat repo dalam keadaan kosong. Folder proyek sudah punya `README.md` dan `.gitignore`.
+Bagian ini untuk aktivasi pertama atau jika pindah ke repo baru. Repo proyek ini adalah [WizyMory/portfolio-wildan](https://github.com/WizyMory/portfolio-wildan).
+
+1. Jika menyalin proyek ke repo lain, buat [repo GitHub kosong](https://github.com/new) dengan visibilitas **Public** jika memakai GitHub Free. Folder proyek sudah punya `README.md` dan `.gitignore`.
 2. Jalankan perintah di bawah dari folder proyek. Ganti `USERNAME` dan `portfolio` sesuai nama akun dan repo. Jika folder ini sudah menjadi repo Git lokal dengan commit awal, lewati `git init`, `git add`, dan `git commit`. Jika `origin` sudah ada, periksa dulu dengan `git remote -v` dan gunakan remote yang menunjuk repo portofolio.
 
    ```bash
