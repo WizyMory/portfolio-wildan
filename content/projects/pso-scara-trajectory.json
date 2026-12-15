@@ -1,6 +1,8 @@
 {
   "title": "PSO for SCARA Trajectory Optimization",
   "category": "Robotika",
+  "year": 2025,
+  "featured": false,
   "summary": "Simulasi optimasi lintasan manipulator SCARA dua derajat kebebasan.",
   "description": "Particle Swarm Optimization (PSO) digunakan untuk mencari lintasan gerak manipulator dua derajat kebebasan dengan mempertimbangkan rintangan. Grafik memperlihatkan konfigurasi lengan, target, dan lintasan pada simulasi.",
   "contributions": [
@@ -13,6 +15,5 @@
   ],
   "cover": "/media/pso-trajectory.webp",
   "cover_alt": "Grafik simulasi lintasan lengan SCARA menuju target di dekat rintangan.",
-  "featured": false,
   "demo_url": "https://youtu.be/sQAzoP695F0"
 }
