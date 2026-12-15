@@ -3,8 +3,8 @@
   "category": "Embedded & IoT",
   "year": 2025,
   "featured": false,
-  "summary": "Perangkat prototipe berbasis ESP32 dengan keluaran suara frekuensi tinggi dan panel surya.",
-  "description": "Prototipe ini dirancang untuk membantu menghalau hama tanaman. ESP32 memungkinkan pengendalian jarak jauh, sedangkan panel surya dan baterai menyediakan daya untuk perangkat. Rangkaian timer 555 digunakan untuk mengatur keluaran suara.",
+  "summary": "Alat pengusir hama tani (burung & tikus) berbasis ESP32 dengan keluaran suara frekuensi tinggi dan panel surya.",
+  "description": "Alat ini dirancang untuk membantu menghalau hama tanaman. ESP32 memungkinkan pengendalian jarak jauh, sedangkan panel surya dan baterai menyediakan daya untuk perangkat. Rangkaian timer 555 digunakan untuk mengatur keluaran suara.",
   "contributions": [
     "Merancang dan merakit sistem kelistrikan perangkat.",
     "Mengatur keluaran suara menggunakan timer 555."
