@@ -1,6 +1,8 @@
 {
   "title": "Line Follower Food Delivery Robot",
   "category": "Robotika",
+  "year": 2025,
+  "featured": false,
   "summary": "Prototipe robot pengantar makanan yang memilih meja dari warna yang dibaca sensor.",
   "description": "Prototipe AGV mengikuti jalur di lantai. Sensor warna TCS3200 membaca warna saat mengambil muatan uji berupa bola pingpong. Hasil pembacaan dipetakan ke meja tujuan.",
   "contributions": [
@@ -14,12 +16,11 @@
   ],
   "cover": "/media/line-follower-robot.webp",
   "cover_alt": "Robot pengantar makanan sedang berada di atas lintasan bergaris.",
-  "featured": false,
+  "demo_url": "https://youtube.com/shorts/yTArxCDJS4g",
   "gallery": [
     {
       "image": "/media/line-follower-track.webp",
       "caption": "Robot dengan muatan uji pada lintasan pengantaran."
     }
-  ],
-  "demo_url": "https://youtube.com/shorts/yTArxCDJS4g"
+  ]
 }
