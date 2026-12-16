@@ -1,0 +1,8 @@
+{
+  "title": "Development of a Laser Controller Website for Medical Purposes",
+  "category": "Biomedic",
+  "year": 2026,
+  "featured": false,
+  "summary": "-",
+  "description": "project involves the development of an interface for a CNC laser machine used to process medical cells. This system utilizes a GRBL-based CNC machine mechanism controlled via an interactive web user interface. It includes buttons and connection indicators, a 12×8 pallet customized to the pallet coordinates, a jog controller and manual laser control, “Start Point” and “Back to Start” settings, a console log, and machine status indicators."
+}
