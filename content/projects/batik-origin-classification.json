@@ -2,7 +2,7 @@
   "title": "Batik Origin Classification",
   "category": "AI",
   "year": 2025,
-  "featured": false,
+  "featured": true,
   "summary": "Klasifikasi daerah asal batik berdasarkan tekstur dan motif kain.",
   "description": "Local Binary Pattern (LBP) merangkum pola intensitas lokal menjadi histogram fitur. Support Vector Machine (SVM) memakai fitur tersebut untuk mengklasifikasikan daerah asal batik. Galeri memuat contoh prediksi dari portofolio.",
   "contributions": [
