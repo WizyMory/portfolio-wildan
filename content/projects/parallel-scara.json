@@ -2,7 +2,7 @@
   "title": "Parallel SCARA",
   "category": "Robotika",
   "year": 2025,
-  "featured": true,
+  "featured": false,
   "summary": "Manipulator paralel yang mengubah pembacaan visi komputer menjadi gerakan untuk menyortir objek.",
   "description": "Proyek ini menggabungkan manipulator SCARA paralel dan model visi komputer untuk tugas penyortiran sampah. Desain paralel digunakan untuk mempelajari kekakuan dan presisi dibandingkan dengan konfigurasi SCARA biasa.",
   "contributions": [
