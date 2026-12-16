@@ -53,13 +53,13 @@ Repo publik dan situs memuat foto, keterangan proyek, serta tautan kontak dari p
 2. Isi judul, bidang, ringkasan kartu, dan deskripsi. Tambahkan tahun, kontribusi, teknologi, tautan demo, dan tautan kode jika ada.
 3. Pilih atau unggah gambar utama. Tulis deskripsi gambar, lalu tambahkan foto dan keterangan di **Galeri** jika perlu.
 4. Aktifkan **Proyek unggulan** jika ingin memprioritaskan proyek di daftar. Proyek unggulan diurutkan lebih dulu, lalu berdasarkan tahun terbaru. Proyek unggulan pertama tampil dalam kartu besar di beranda.
-5. Simpan. Entri baru mendapat kartu di beranda dan halaman detail sendiri. Nama file yang dibuat saat menambah entri menentukan alamat halaman proyek.
+5. Klik **Create entry**. Pages CMS membuat nama file `.json` dari judul dan situs membuat kartu serta halaman detail untuk proyek itu.
 
 ### Prestasi atau sertifikasi
 
 1. Pilih **Prestasi & Sertifikasi**, lalu buat entri baru.
 2. Pilih **Sertifikasi** atau **Prestasi**. Isi nama, penerbit atau nama acara, dan tahun.
-3. Tambahkan tanggal terbit, keterangan, foto dokumen, atau URL verifikasi jika tersedia, lalu simpan.
+3. Tambahkan tanggal terbit, keterangan, foto dokumen, atau URL verifikasi jika tersedia, lalu klik **Create entry**. Pages CMS membuat nama file dari judul.
 
 ### Profil, keahlian, dan kontak
 
@@ -87,5 +87,6 @@ Untuk mengunggah foto, gunakan pemilih gambar Pages CMS. Foto tersimpan di `asse
 ### Kalau pembaruan belum muncul
 
 - **Repo belum terlihat di CMS** — cek apakah GitHub App Pages CMS diberi akses ke repo itu dan branch **main** berisi `.pages.yml`.
+- **Entry extension does not match its content schema** — muat ulang Pages CMS pada branch **main** agar formulir memakai aturan nama file terbaru. Pada formulir terbaru, nama file dibuat otomatis dari judul.
 - **Situs belum berubah** — cek apakah commit Pages CMS masuk ke **main** dan apakah workflow terbaru berhasil.
 - **Build gagal dengan `Media tidak ditemukan`** — buka kembali entri dan pilih gambar yang tersedia, atau kosongkan referensi gambar yang opsional. Simpan kembali untuk memicu deploy baru.

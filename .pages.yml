@@ -34,9 +34,7 @@ content:
     type: collection
     path: content/projects
     format: json
-    filename:
-      template: "{primary}.json"
-      field: create
+    filename: "{primary}.json"
     view:
       primary: title
       fields: [title, category, year]
@@ -66,9 +64,7 @@ content:
     type: collection
     path: content/certificates
     format: json
-    filename:
-      template: "{primary}.json"
-      field: create
+    filename: "{primary}.json"
     view:
       primary: title
       fields: [title, kind, issuer, year]
