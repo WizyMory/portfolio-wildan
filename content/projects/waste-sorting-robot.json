@@ -2,7 +2,7 @@
   "title": "Waste Sorting Robot",
   "category": "Robotika",
   "year": 2024,
-  "featured": false,
+  "featured": true,
   "summary": "Robot AGV yang mengenali dan menyortir sembilan jenis sampah untuk KRTMI 2024.",
   "description": "Robot menggunakan visi komputer untuk mengenali sembilan jenis sampah. Lengan SCARA dengan pengisap mengambil objek, sementara empat roda mecanum membantu robot bergerak di arena. Tim Universitas Airlangga menjuarai KRTMI 2024.",
   "contributions": [
