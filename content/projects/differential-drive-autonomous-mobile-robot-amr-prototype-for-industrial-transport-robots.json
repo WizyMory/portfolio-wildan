@@ -1,0 +1,27 @@
+{
+  "title": "Differential-Drive Autonomous Mobile Robot (AMR) Prototype for Industrial Transport Robots",
+  "category": "Robotics",
+  "year": 2026,
+  "featured": true,
+  "summary": "-",
+  "description": "-",
+  "contributions": [
+    "Performing mapping for map creation ",
+    "Developing and integrating all robot operating systems from the core and backend (Python) to the frontend (Python & FastAPI)"
+  ],
+  "technologies": [
+    "Autonomous Mobile Robot (AMR)",
+    "ROS 2",
+    "BLDC motor encoder",
+    "Lidar "
+  ],
+  "cover": "/media/image.png",
+  "cover_alt": "Hardware prototype display",
+  "demo_url": "https://youtu.be/wNlyMdixoxg",
+  "gallery": [
+    {
+      "image": "/media/image-1.png",
+      "caption": "User interface display"
+    }
+  ]
+}
