@@ -3,8 +3,8 @@
   "category": "Robotics",
   "year": 2026,
   "featured": true,
-  "summary": "-",
-  "description": "-",
+  "summary": "This project develops a system for remotely operating an Autonomous Mobile Robot (AMR) in a warehouse through a user interface. The interface displays a map, the robot's current position, and predefined station points that the robot can be directed to move to. It also provides buttons for accessing the robot's various functions.",
+  "description": "This project is to develop a system for remotely operating an AMR in a warehouse setting, using a user interface as the means to control the robot. The user interface includes a map display, the robot’s current position, and station points so that the robot can move to the predefined stations, it also features several buttons for accessing various robot functions.",
   "contributions": [
     "Performing mapping for map creation ",
     "Developing and integrating all robot operating systems from the core and backend (Python) to the frontend (Python & FastAPI)"
